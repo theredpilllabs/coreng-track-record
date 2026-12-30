@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-30",
+  "model_version": "continuous_allocation_v1",
+  "phase": "EXPANSION",
+  "regime": "EXPANSION",
+  "gpsi": 50.04,
+  "routing_mode": "REGIME",
+  "stress": {
+    "stress_score_global": 0.3970077010330685,
+    "vix_zscore": -0.8403884454632844,
+    "hy_spread_proxy_zs": -0.7979991334503597,
+    "vol_realized_zscore_spy": 1.0465280852131091,
+    "yield_curve_stress_pct": 93.3852140077821,
+    "gdelt_stress_pct": 4.426002766251729,
+    "gold_stress_pct": 23.544303797468356,
+    "fxy_stress_pct": 27.341772151898734
+  },
+  "portfolio_allocations": [
+    {
+      "profile": "CONSERVATIVO",
+      "phase": "EXPANSION",
+      "regime": "RISK_OFF",
+      "equity_weight": 0.2129,
+      "bond_weight": 0.4849,
+      "gold_weight": 0.1207,
+      "risk_scalar": 0.54,
+      "realized_vol": 19.60088348766145,
+      "asset_weights": [
+        {
+          "amount": 42.98227254770806,
+          "symbol": "SPY",
+          "weight": 0.08596454509541611
+        },
+        {
+          "amount": 20.908625668108833,
+          "symbol": "VGK",
+          "weight": 0.041817251336217665
+        },
+        {
+          "amount": 26.90147475099738,
+          "symbol": "EEM",
+          "weight": 0.05380294950199476
+        },
+        {
+          "amount": 15.647044376458433,
+          "symbol": "FXI",
+          "weight": 0.031294088752916865
+        },
+        {
+          "amount": 161.62904983961585,
+          "symbol": "LQD",
+          "weight": 0.3232580996792317
+        },
+        {
+          "amount": 80.81452491980792,
+          "symbol": "EMB",
+          "weight": 0.16162904983961585
+        },
+        {
+          "amount": 42.251823196315875,
+          "symbol": "GLD",
+          "weight": 0.08450364639263175
+        },
+        {
+          "amount": 18.107924226992516,
+          "symbol": "GDX",
+          "weight": 0.03621584845398503
+        }
+      ]
+    },
+    {
+      "profile": "CRESCITA",
+      "phase": "EXPANSION",
+      "regime": "RISK_OFF",
+      "equity_weight": 0.4505,
+      "bond_weight": 0.272,
+      "gold_weight": 0.096,
+      "risk_scalar": 0.826,
+      "realized_vol": 19.60088348766145,
+      "asset_weights": [
+        {
+          "amount": 90.95489565516974,
+          "symbol": "SPY",
+          "weight": 0.18190979131033946
+        },
+        {
+          "amount": 44.2447956613976,
+          "symbol": "VGK",
+          "weight": 0.08848959132279521
+        },
+        {
+          "amount": 56.926278763676535,
+          "symbol": "EEM",
+          "weight": 0.11385255752735307
+        },
+        {
+          "amount": 33.110750181785704,
+          "symbol": "FXI",
+          "weight": 0.06622150036357141
+        },
+        {
+          "amount": 90.65652190518826,
+          "symbol": "LQD",
+          "weight": 0.18131304381037652
+        },
+        {
+          "amount": 45.32826095259413,
+          "symbol": "EMB",
+          "weight": 0.09065652190518826
+        },
+        {
+          "amount": 33.614865484334985,
+          "symbol": "GLD",
+          "weight": 0.06722973096866997
+        },
+        {
+          "amount": 14.40637092185785,
+          "symbol": "GDX",
+          "weight": 0.028812741843715697
+        }
+      ]
+    },
+    {
+      "profile": "MODERATO",
+      "phase": "EXPANSION",
+      "regime": "RISK_OFF",
+      "equity_weight": 0.3156,
+      "bond_weight": 0.3969,
+      "gold_weight": 0.1059,
+      "risk_scalar": 0.643,
+      "realized_vol": 19.60088348766145,
+      "asset_weights": [
+        {
+          "amount": 63.728086183122116,
+          "symbol": "SPY",
+          "weight": 0.12745617236624424
+        },
+        {
+          "amount": 31.00037805281029,
+          "symbol": "VGK",
+          "weight": 0.06200075610562058
+        },
+        {
+          "amount": 39.88573427525904,
+          "symbol": "EEM",
+          "weight": 0.07977146855051807
+        },
+        {
+          "amount": 23.199243163033984,
+          "symbol": "FXI",
+          "weight": 0.04639848632606797
+        },
+        {
+          "amount": 132.31510469249355,
+          "symbol": "LQD",
+          "weight": 0.2646302093849871
+        },
+        {
+          "amount": 66.15755234624677,
+          "symbol": "EMB",
+          "weight": 0.13231510469249355
+        },
+        {
+          "amount": 37.06964856912734,
+          "symbol": "GLD",
+          "weight": 0.07413929713825468
+        },
+        {
+          "amount": 15.886992243911717,
+          "symbol": "GDX",
+          "weight": 0.03177398448782343
+        }
+      ]
+    }
+  ],
+  "paper_signals": [
+    {
+      "profilo": "PAC",
+      "symbol": "SHY",
+      "action": "BUY",
+      "weight": 0.28,
+      "expected_return": 0.52,
+      "holding_period": 90,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "PAC",
+      "symbol": "SPY",
+      "action": "BUY",
+      "weight": 0.28,
+      "expected_return": 2.994,
+      "holding_period": 90,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "PAC",
+      "symbol": "USMV",
+      "action": "BUY",
+      "weight": 0.1362,
+      "expected_return": 3.274,
+      "holding_period": 90,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "PAC",
+      "symbol": "QUAL",
+      "action": "BUY",
+      "weight": 0.1098,
+      "expected_return": 4.149,
+      "holding_period": 90,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "PAC",
+      "symbol": "VLUE",
+      "action": "BUY",
+      "weight": 0.104,
+      "expected_return": 4.605,
+      "holding_period": 90,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "BDRY",
+      "action": "BUY",
+      "weight": 0.28,
+      "expected_return": 2.32,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "EWC",
+      "action": "BUY",
+      "weight": 0.1189,
+      "expected_return": 0.95,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "SPY",
+      "action": "BUY",
+      "weight": 0.118,
+      "expected_return": 0.996,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "EWI",
+      "action": "BUY",
+      "weight": 0.1131,
+      "expected_return": 0.935,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "XLE",
+      "action": "BUY",
+      "weight": 0.1112,
+      "expected_return": 1.451,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "EWT",
+      "action": "SELL",
+      "weight": 0.1077,
+      "expected_return": 0.941,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "UNG",
+      "action": "SELL",
+      "weight": 0.1025,
+      "expected_return": -0.634,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "UUP",
+      "action": "SELL",
+      "weight": 0.1013,
+      "expected_return": -0.385,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "FXY",
+      "action": "SELL",
+      "weight": 0.0961,
+      "expected_return": -0.163,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "FXF",
+      "action": "SELL",
+      "weight": 0.0924,
+      "expected_return": 0.165,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "XLI",
+      "action": "BUY",
+      "weight": 0.0878,
+      "expected_return": 0.998,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "XLB",
+      "action": "BUY",
+      "weight": 0.0771,
+      "expected_return": 0.881,
+      "holding_period": 30,
+      "confidence": 0.492
+    },
+    {
+      "profilo": "SPECULATIVE",
+      "symbol": "XLY",
+      "action": "BUY",
+      "weight": 0.0739,
+      "expected_return": 0.981,
+      "holding_period": 30,
+      "confidence": 0.492
+    }
+  ]
+}
